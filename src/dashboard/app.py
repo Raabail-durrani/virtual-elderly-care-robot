@@ -32,7 +32,6 @@ from navigation_adapter import NavigationAdapter
 
 st.set_page_config(page_title="Caregiver Dashboard", page_icon="🤖", layout="wide")
 st.title("🤖 Virtual Elderly-Care Robot")
-st.caption("Person 5 — Caregiver Dashboard & System Integration")
 
 
 def create_simulation():
