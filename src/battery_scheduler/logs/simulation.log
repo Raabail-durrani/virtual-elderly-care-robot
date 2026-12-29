@@ -1,0 +1,43 @@
+INFO person3.events: 2026-01-05T07:55:00 | TASK_ADDED | Task added: Morning medicine
+INFO person3.events: 2026-01-05T07:55:00 | TASK_ADDED | Task added: Breakfast reminder
+INFO person3.events: 2026-01-05T07:55:00 | TASK_ADDED | Task added: Afternoon medicine
+INFO person3.events: 2026-01-05T07:55:00 | TASK_ADDED | Task added: Evening walk
+INFO person3.events: 2026-01-05T07:55:00 | TASK_ADDED | Task added: Night medicine
+INFO person3.events: 2026-01-05T08:00:00 | TASK_REMINDER | REMINDER [HIGH] Morning medicine: Take the morning tablets after water
+INFO person3.events: 2026-01-05T08:02:00 | TASK_DONE | Morning medicine confirmed done by Mrs. Khan
+INFO person3.events: 2026-01-05T08:30:00 | TASK_REMINDER | REMINDER [MEDIUM] Breakfast reminder: Time for breakfast
+INFO person3.events: 2026-01-05T08:32:00 | TASK_SNOOZED | Breakfast reminder snoozed until 08:42
+INFO person3.events: 2026-01-05T08:42:00 | TASK_REMINDER | REMINDER [MEDIUM] Breakfast reminder: Time for breakfast
+INFO person3.events: 2026-01-05T08:44:00 | TASK_DONE | Breakfast reminder confirmed done by Mrs. Khan
+INFO person3.events: 2026-01-05T13:13:00 | LOW_BATTERY | Battery low (25.0%)
+INFO person3.events: 2026-01-05T13:13:00 | STATE_CHANGED | NORMAL -> LOW_BATTERY (battery at or below low threshold)
+INFO person3.events: 2026-01-05T13:13:00 | ACTIVITIES_PAUSED | Non-essential activities paused
+INFO person3.events: 2026-01-05T13:13:00 | STATE_CHANGED | LOW_BATTERY -> RETURNING_TO_DOCK (docking requested)
+INFO person3.events: 2026-01-05T13:13:00 | DOCKING_REQUESTED | Docking requested (DOCK-001, attempt 1)
+INFO person3.events: 2026-01-05T13:17:00 | DOCKING_ARRIVED | Arrived at docking station
+INFO person3.events: 2026-01-05T13:17:00 | STATE_CHANGED | RETURNING_TO_DOCK -> DOCKED (navigation reported arrival)
+INFO person3.events: 2026-01-05T13:17:00 | STATE_CHANGED | DOCKED -> CHARGING (charger engaged)
+INFO person3.events: 2026-01-05T13:17:00 | CHARGING_STARTED | Charging started
+INFO person3.events: 2026-01-05T13:45:00 | TASK_REMINDER | REMINDER [HIGH] Afternoon medicine: Take the afternoon tablets
+INFO person3.events: 2026-01-05T14:14:00 | CHARGING_COMPLETED | Charging complete (80.4%)
+INFO person3.events: 2026-01-05T14:14:00 | STATE_CHANGED | CHARGING -> RESUMING (resume threshold reached)
+INFO person3.events: 2026-01-05T14:15:00 | STATE_CHANGED | RESUMING -> NORMAL (normal operation resumed)
+INFO person3.events: 2026-01-05T14:15:00 | ACTIVITIES_RESUMED | Non-essential activities resumed
+INFO person3.events: 2026-01-05T14:15:00 | TASK_MISSED | MISSED: Afternoon medicine
+INFO person3.events: 2026-01-05T17:30:00 | TASK_REMINDER | REMINDER [LOW] Evening walk: Gentle 15 minute walk
+INFO person3.events: 2026-01-05T17:40:00 | TASK_DONE | Evening walk confirmed done by Mrs. Khan
+INFO person3.events: 2026-01-05T18:47:00 | LOW_BATTERY | Battery low (25.0%)
+INFO person3.events: 2026-01-05T18:47:00 | STATE_CHANGED | NORMAL -> LOW_BATTERY (battery at or below low threshold)
+INFO person3.events: 2026-01-05T18:47:00 | ACTIVITIES_PAUSED | Non-essential activities paused
+INFO person3.events: 2026-01-05T18:47:00 | STATE_CHANGED | LOW_BATTERY -> RETURNING_TO_DOCK (docking requested)
+INFO person3.events: 2026-01-05T18:47:00 | DOCKING_REQUESTED | Docking requested (DOCK-002, attempt 1)
+INFO person3.events: 2026-01-05T18:51:00 | DOCKING_ARRIVED | Arrived at docking station
+INFO person3.events: 2026-01-05T18:51:00 | STATE_CHANGED | RETURNING_TO_DOCK -> DOCKED (navigation reported arrival)
+INFO person3.events: 2026-01-05T18:51:00 | STATE_CHANGED | DOCKED -> CHARGING (charger engaged)
+INFO person3.events: 2026-01-05T18:51:00 | CHARGING_STARTED | Charging started
+INFO person3.events: 2026-01-05T19:48:00 | CHARGING_COMPLETED | Charging complete (80.4%)
+INFO person3.events: 2026-01-05T19:48:00 | STATE_CHANGED | CHARGING -> RESUMING (resume threshold reached)
+INFO person3.events: 2026-01-05T19:49:00 | STATE_CHANGED | RESUMING -> NORMAL (normal operation resumed)
+INFO person3.events: 2026-01-05T19:49:00 | ACTIVITIES_RESUMED | Non-essential activities resumed
+INFO person3.events: 2026-01-05T21:00:00 | TASK_REMINDER | REMINDER [HIGH] Night medicine: Take the night tablets
+INFO person3.events: 2026-01-05T21:02:00 | TASK_DONE | Night medicine confirmed done by Mrs. Khan

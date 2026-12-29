@@ -1,0 +1,7 @@
+[
+  {"name": "Morning medicine", "time": "08:00", "category": "MEDICINE", "priority": "HIGH", "description": "Take the morning tablets after water"},
+  {"name": "Breakfast reminder", "time": "08:30", "category": "MEAL", "priority": "MEDIUM", "description": "Time for breakfast"},
+  {"name": "Afternoon medicine", "time": "13:45", "category": "MEDICINE", "priority": "HIGH", "description": "Take the afternoon tablets"},
+  {"name": "Evening walk", "time": "17:30", "category": "EXERCISE", "priority": "LOW", "description": "Gentle 15 minute walk"},
+  {"name": "Night medicine", "time": "21:00", "category": "MEDICINE", "priority": "HIGH", "description": "Take the night tablets"}
+]

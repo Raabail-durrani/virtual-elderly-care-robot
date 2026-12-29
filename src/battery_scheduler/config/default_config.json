@@ -1,0 +1,25 @@
+{
+  "battery": {
+    "initial_level": 100,
+    "low_threshold": 25,
+    "critical_threshold": 10,
+    "resume_threshold": 80,
+    "movement_drain_per_minute": 0.5,
+    "idle_drain_per_minute": 0.08,
+    "charging_rate_per_minute": 1.0
+  },
+  "docking": {
+    "max_attempts": 3,
+    "retry_delay_seconds": 120,
+    "docking_timeout_seconds": 900,
+    "charge_retry_delay_seconds": 120
+  },
+  "scheduler": {
+    "default_snooze_minutes": 10,
+    "max_snooze_minutes": 120,
+    "max_snoozes": 3,
+    "miss_window_minutes": 30,
+    "early_confirm_minutes": 60,
+    "max_deferral_minutes": 180
+  }
+}
