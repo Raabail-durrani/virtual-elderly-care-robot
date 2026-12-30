@@ -82,7 +82,6 @@ Provides the Streamlit caregiver dashboard. The dashboard displays robot status 
 │   ├── battery_scheduler/
 │   ├── monitoring_emergency/
 │   └── dashboard/
-├── tests/
 ├── README.md
 └── requirements.txt
 ```
