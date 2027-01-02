@@ -8,7 +8,7 @@
 | 2 | Bushra Shamaim | F23BARIN1M01022 |
 | 3 | Javeria Javeed | F23BARIN1M01044 |
 | 4 | Imsa Ismail | F23BARIN1M01092 |
-| 5 | Raabail Durrani (Group Leader) | F23BARIN1M01062 |
+| 5 | Raabail Durrani | F23BARIN1M01062 |
 
 **Program:** BS Artificial Intelligence  
 **University:** The Islamia University of Bahawalpur  
